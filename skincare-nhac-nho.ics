@@ -1,0 +1,1391 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Skincare routine//VI
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Skincare 7 ngày
+X-WR-TIMEZONE:Asia/Ho_Chi_Minh
+BEGIN:VTIMEZONE
+TZID:Asia/Ho_Chi_Minh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0700
+TZOFFSETTO:+0700
+TZNAME:ICT
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:skincare-p1-0-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261214T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:☀️ Thứ 2 – Skincare sáng
+DESCRIPTION:Thứ 2 – Sáng · Tuần 1–2 · Làm quen\n1) CeraVe Foami
+ ng Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Foamin
+ g Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, massage
+  30 giây\, rửa nước mát.\n2) Bringreen Tea Tree Cica Soothing Toner
+  (Chai nước xanh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE C
+ ICA”): 3–4 giọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp kh
+ ắp mặt.\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ giọt 
+ 60ml · hộp ghi “Blemish Formula”): 2–3 giọt. Chấm 5 điểm r
+ ồi tán đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The Ordinar
+ y Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydratio
+ n Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nh
+ ẹ cho thấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizing Sun 
+ Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “자작나무 수
+ 분 선크림”): 2 đốt ngón tay. Chấm đều mặt và cổ\, tán
+  nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi biển\, ra mồ 
+ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuýp nhãn
+  cam\, băng xanh).\nLưu ý: Tuần làm quen: Niacinamide sáng nay · 
+ ☀ Ra nắng sau 15 phút · dặm lại sau 2–3 giờ nếu ở ngoài
+  trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 2 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p1-0-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261214T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:🌙 Thứ 2 – Đêm phục hồi · chưa dùng Azelaic
+DESCRIPTION:Thứ 2 – Tối · Tuần 1–2 · Làm quen\n1) Garnier Mice
+ llar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, nắp 
+ xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 5 gi
+ ây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleanser (
+ Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanser”
+ ): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rửa n
+ ước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nước xanh
+  ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3–4 gi
+ ọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt.\n4) B
+ ringreen Zinc Teca 1.2% Blemish Serum (Chai thủy tinh xanh lá đậm\, 
+ nắp nhỏ giọt trắng): 2–3 giọt. Vỗ nhẹ khắp mặt\, thêm
+  1 giọt ở cánh mũi\, lông mày.\n5) The Ordinary Hyaluronic Acid 2%
+  + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support Formula”
+ ): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho thấm.\n6) T
+ he Ordinary Natural Moisturizing Factors + HA (Tuýp · hộp ghi “Surfa
+ ce Hydration Formula” (KHÔNG có chữ Rich)): Nửa hạt đậu. Lớ
+ p mỏng lên má. Tránh cánh mũi\, rãnh mũi\, lông mày.\nLưu ý: 
+ ☾ Đêm phục hồi · không hoạt chất mạnh · Viêm da tiết b
+ ã: KHÔNG thoa kem dưỡng NMF vào cánh mũi\, rãnh mũi\, lông mày
+  · Mụn sưng: dán Micro Dot Patch (hộp đỏ trắng) qua đêm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 2 – Đêm phục hồi · chưa dùng Azelaic
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p1-1-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261215T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:☀️ Thứ 3 – Skincare sáng
+DESCRIPTION:Thứ 3 – Sáng · Tuần 1–2 · Làm quen\n1) CeraVe Foami
+ ng Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Foamin
+ g Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, massage
+  30 giây\, rửa nước mát.\n2) Mediheal Madecassoside Blemish Pad (H
+ ộp vuông nhựa xanh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH PA
+ D”): 1 miếng pad. Lau nhẹ từ trong ra ngoài\, không chà xát.\n
+ 3) The Ordinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp g
+ hi “Hydration Support Formula”): 2–3 giọt. Thoa khi da còn hơi 
+ ẩm\, vỗ nhẹ cho thấm. Chờ 1 phút.\n4) Round Lab Birch Juice Moi
+ sturizing Sun Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “
+ 자작나무 수분 선크림”): 2 đốt ngón tay. Chấm đều mặt
+  và cổ\, tán nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi b
+ iển\, ra mồ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF
+ 50+ (tuýp nhãn cam\, băng xanh).\nLưu ý: Tuần làm quen: hôm nay N
+ GHỈ Niacinamide · ☀ Ra nắng sau 15 phút · dặm lại sau 2–3 g
+ iờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 3 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p1-1-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261215T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:🌙 Thứ 3 – Đêm phục hồi
+DESCRIPTION:Thứ 3 – Tối · Tuần 1–2 · Làm quen\n1) Garnier Mice
+ llar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, nắp 
+ xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 5 gi
+ ây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleanser (
+ Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanser”
+ ): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rửa n
+ ước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nước xanh
+  ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3–4 gi
+ ọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt.\n4) B
+ ringreen Zinc Teca 1.2% Blemish Serum (Chai thủy tinh xanh lá đậm\, 
+ nắp nhỏ giọt trắng): 2–3 giọt. Vỗ nhẹ khắp mặt\, thêm
+  1 giọt ở cánh mũi\, lông mày.\n5) The Ordinary Hyaluronic Acid 2%
+  + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support Formula”
+ ): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho thấm.\n6) T
+ he Ordinary Natural Moisturizing Factors + HA (Tuýp · hộp ghi “Surfa
+ ce Hydration Formula” (KHÔNG có chữ Rich)): Nửa hạt đậu. Lớ
+ p mỏng lên má. Tránh cánh mũi\, rãnh mũi\, lông mày.\nLưu ý: 
+ ☾ Đêm phục hồi · không hoạt chất mạnh · Viêm da tiết b
+ ã: KHÔNG thoa kem dưỡng NMF vào cánh mũi\, rãnh mũi\, lông mày
+  · Mụn sưng: dán Micro Dot Patch (hộp đỏ trắng) qua đêm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 3 – Đêm phục hồi
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p1-2-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261216T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:☀️ Thứ 4 – Skincare sáng
+DESCRIPTION:Thứ 4 – Sáng · Tuần 1–2 · Làm quen\n1) CeraVe Foami
+ ng Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Foamin
+ g Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, massage
+  30 giây\, rửa nước mát.\n2) Bringreen Tea Tree Cica Soothing Toner
+  (Chai nước xanh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE C
+ ICA”): 3–4 giọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp kh
+ ắp mặt.\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ giọt 
+ 60ml · hộp ghi “Blemish Formula”): 2–3 giọt. Chấm 5 điểm r
+ ồi tán đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The Ordinar
+ y Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydratio
+ n Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nh
+ ẹ cho thấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizing Sun 
+ Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “자작나무 수
+ 분 선크림”): 2 đốt ngón tay. Chấm đều mặt và cổ\, tán
+  nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi biển\, ra mồ 
+ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuýp nhãn
+  cam\, băng xanh).\nLưu ý: Tuần làm quen: Niacinamide sáng nay · 
+ ☀ Ra nắng sau 15 phút · dặm lại sau 2–3 giờ nếu ở ngoài
+  trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 4 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p1-2-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261216T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:🌙 Thứ 4 – Ủ bã nhờn ilso
+DESCRIPTION:Thứ 4 – Tối · Tuần 1–2 · Làm quen\n1) Garnier Mice
+ llar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, nắp 
+ xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 5 gi
+ ây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleanser (
+ Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanser”
+ ): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rửa n
+ ước mát.\n3) ilso Super Melting Sebum Softener (bộ kit) (Chai trong 
+ đầu nhọn chữ “ilso” + bông ủ\, màng ủ mũi\, que gạt): 
+ Thấm đẫm bông ủ. Đắp bông lên mũi\, cánh mũi\, cằm\; ph
+ ủ màng ủ mũi trong kit. Ủ 10–15 phút.\n4) Gỡ màng ủ · đ
+ ẩy nhẹ bã nhờn (KHÔNG nặn\, không cạy bằng móng tay): Nh
+ ẹ tay. Gỡ màng ủ\; dùng que gạt trong kit hoặc tăm bông đ
+ ẩy nhẹ.\n5) Rửa lại bằng nước ấm (Không cần sữa rửa 
+ mặt lần 2): Nước ấm. Vốc nước ấm rửa sạch dung dịch 
+ còn lại.\n6) Mediheal Madecassoside Blemish Pad (Hộp vuông nhựa xa
+ nh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH PAD”): 1 miếng pad.
+  Đắp pad lên vùng vừa làm sạch\, như mặt nạ giấy. Chờ 3
+  phút.\n7) Bringreen Zinc Teca 1.2% Blemish Serum (Chai thủy tinh xanh 
+ lá đậm\, nắp nhỏ giọt trắng): 2–3 giọt. Vỗ nhẹ khắp 
+ mặt\, thêm 1 giọt ở cánh mũi\, lông mày.\n8) The Ordinary Natur
+ al Moisturizing Factors + HA (Tuýp · hộp ghi “Surface Hydration Form
+ ula” (KHÔNG có chữ Rich)): Nửa hạt đậu. Lớp mỏng lên má
+ . Tránh cánh mũi\, rãnh mũi\, lông mày.\nLưu ý: ✕ KHÔNG dùng 
+ Azelaic tối nay · Không nặn\, không cạy\, không dùng miếng l
+ ột mũi · Viêm da tiết bã: KHÔNG thoa kem dưỡng NMF vào cánh 
+ mũi\, rãnh mũi\, lông mày
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 4 – Ủ bã nhờn ilso
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p1-3-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261217T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:☀️ Thứ 5 – Skincare sáng
+DESCRIPTION:Thứ 5 – Sáng · Tuần 1–2 · Làm quen\n1) CeraVe Foami
+ ng Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Foamin
+ g Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, massage
+  30 giây\, rửa nước mát.\n2) Mediheal Madecassoside Blemish Pad (H
+ ộp vuông nhựa xanh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH PA
+ D”): 1 miếng pad. Lau nhẹ từ trong ra ngoài\, không chà xát.\n
+ 3) The Ordinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp g
+ hi “Hydration Support Formula”): 2–3 giọt. Thoa khi da còn hơi 
+ ẩm\, vỗ nhẹ cho thấm. Chờ 1 phút.\n4) Round Lab Birch Juice Moi
+ sturizing Sun Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “
+ 자작나무 수분 선크림”): 2 đốt ngón tay. Chấm đều mặt
+  và cổ\, tán nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi b
+ iển\, ra mồ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF
+ 50+ (tuýp nhãn cam\, băng xanh).\nLưu ý: Tuần làm quen: hôm nay N
+ GHỈ Niacinamide · ☀ Ra nắng sau 15 phút · dặm lại sau 2–3 g
+ iờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 5 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p1-3-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261217T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:🌙 Thứ 5 – Đêm phục hồi · chưa dùng Azelaic
+DESCRIPTION:Thứ 5 – Tối · Tuần 1–2 · Làm quen\n1) Garnier Mice
+ llar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, nắp 
+ xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 5 gi
+ ây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleanser (
+ Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanser”
+ ): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rửa n
+ ước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nước xanh
+  ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3–4 gi
+ ọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt.\n4) B
+ ringreen Zinc Teca 1.2% Blemish Serum (Chai thủy tinh xanh lá đậm\, 
+ nắp nhỏ giọt trắng): 2–3 giọt. Vỗ nhẹ khắp mặt\, thêm
+  1 giọt ở cánh mũi\, lông mày.\n5) The Ordinary Hyaluronic Acid 2%
+  + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support Formula”
+ ): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho thấm.\n6) T
+ he Ordinary Natural Moisturizing Factors + HA (Tuýp · hộp ghi “Surfa
+ ce Hydration Formula” (KHÔNG có chữ Rich)): Nửa hạt đậu. Lớ
+ p mỏng lên má. Tránh cánh mũi\, rãnh mũi\, lông mày.\nLưu ý: 
+ ☾ Đêm phục hồi · không hoạt chất mạnh · Viêm da tiết b
+ ã: KHÔNG thoa kem dưỡng NMF vào cánh mũi\, rãnh mũi\, lông mày
+  · Mụn sưng: dán Micro Dot Patch (hộp đỏ trắng) qua đêm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 5 – Đêm phục hồi · chưa dùng Azelaic
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p1-4-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261218T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:☀️ Thứ 6 – Skincare sáng
+DESCRIPTION:Thứ 6 – Sáng · Tuần 1–2 · Làm quen\n1) CeraVe Foami
+ ng Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Foamin
+ g Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, massage
+  30 giây\, rửa nước mát.\n2) Bringreen Tea Tree Cica Soothing Toner
+  (Chai nước xanh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE C
+ ICA”): 3–4 giọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp kh
+ ắp mặt.\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ giọt 
+ 60ml · hộp ghi “Blemish Formula”): 2–3 giọt. Chấm 5 điểm r
+ ồi tán đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The Ordinar
+ y Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydratio
+ n Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nh
+ ẹ cho thấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizing Sun 
+ Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “자작나무 수
+ 분 선크림”): 2 đốt ngón tay. Chấm đều mặt và cổ\, tán
+  nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi biển\, ra mồ 
+ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuýp nhãn
+  cam\, băng xanh).\nLưu ý: Tuần làm quen: Niacinamide sáng nay · 
+ ☀ Ra nắng sau 15 phút · dặm lại sau 2–3 giờ nếu ở ngoài
+  trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 6 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p1-4-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261218T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:🌙 Thứ 6 – Đêm phục hồi
+DESCRIPTION:Thứ 6 – Tối · Tuần 1–2 · Làm quen\n1) Garnier Mice
+ llar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, nắp 
+ xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 5 gi
+ ây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleanser (
+ Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanser”
+ ): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rửa n
+ ước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nước xanh
+  ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3–4 gi
+ ọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt.\n4) B
+ ringreen Zinc Teca 1.2% Blemish Serum (Chai thủy tinh xanh lá đậm\, 
+ nắp nhỏ giọt trắng): 2–3 giọt. Vỗ nhẹ khắp mặt\, thêm
+  1 giọt ở cánh mũi\, lông mày.\n5) The Ordinary Hyaluronic Acid 2%
+  + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support Formula”
+ ): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho thấm.\n6) T
+ he Ordinary Natural Moisturizing Factors + HA (Tuýp · hộp ghi “Surfa
+ ce Hydration Formula” (KHÔNG có chữ Rich)): Nửa hạt đậu. Lớ
+ p mỏng lên má. Tránh cánh mũi\, rãnh mũi\, lông mày.\nLưu ý: 
+ ☾ Đêm phục hồi · không hoạt chất mạnh · Viêm da tiết b
+ ã: KHÔNG thoa kem dưỡng NMF vào cánh mũi\, rãnh mũi\, lông mày
+  · Mụn sưng: dán Micro Dot Patch (hộp đỏ trắng) qua đêm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 6 – Đêm phục hồi
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p1-5-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261219T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:☀️ Thứ 7 – Skincare sáng
+DESCRIPTION:Thứ 7 – Sáng · Tuần 1–2 · Làm quen\n1) CeraVe Foami
+ ng Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Foamin
+ g Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, massage
+  30 giây\, rửa nước mát.\n2) Mediheal Madecassoside Blemish Pad (H
+ ộp vuông nhựa xanh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH PA
+ D”): 1 miếng pad. Lau nhẹ từ trong ra ngoài\, không chà xát.\n
+ 3) The Ordinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp g
+ hi “Hydration Support Formula”): 2–3 giọt. Thoa khi da còn hơi 
+ ẩm\, vỗ nhẹ cho thấm. Chờ 1 phút.\n4) Round Lab Birch Juice Moi
+ sturizing Sun Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “
+ 자작나무 수분 선크림”): 2 đốt ngón tay. Chấm đều mặt
+  và cổ\, tán nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi b
+ iển\, ra mồ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF
+ 50+ (tuýp nhãn cam\, băng xanh).\nLưu ý: Tuần làm quen: hôm nay N
+ GHỈ Niacinamide · ☀ Ra nắng sau 15 phút · dặm lại sau 2–3 g
+ iờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 7 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p1-5-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261219T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:🌙 Thứ 7 – Mặt nạ đất sét
+DESCRIPTION:Thứ 7 – Tối · Tuần 1–2 · Làm quen\n1) Garnier Mice
+ llar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, nắp 
+ xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 5 gi
+ ây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleanser (
+ Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanser”
+ ): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rửa n
+ ước mát.\n3) innisfree Super Volcanic Pore Clay Mask 2X (Hũ thủy ti
+ nh đen\, nắp đen\, chữ trắng “Super Volcanic”): Lớp mỏng\,
+  1 thìa gạt. Tuần đầu: chỉ thoa chữ T\, 5 phút rồi rửa. C
+ hờ 5 phút.\n4) Mediheal Madecassoside Blemish Pad (Hộp vuông nhựa 
+ xanh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH PAD”): 1 miếng pa
+ d. Đắp pad lên vùng vừa làm sạch\, như mặt nạ giấy. Chờ
+  3 phút.\n5) The Ordinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml
+  · hộp ghi “Hydration Support Formula”): 2–3 giọt. Thoa khi da 
+ còn hơi ẩm\, vỗ nhẹ cho thấm.\n6) Bringreen Zinc Teca 1.2% Blemi
+ sh Serum (Chai thủy tinh xanh lá đậm\, nắp nhỏ giọt trắng): 
+ 2–3 giọt. Vỗ nhẹ khắp mặt\, thêm 1 giọt ở cánh mũi\, l
+ ông mày.\n7) The Ordinary Natural Moisturizing Factors + HA (Tuýp · h
+ ộp ghi “Surface Hydration Formula” (KHÔNG có chữ Rich)): Nửa h
+ ạt đậu. Lớp mỏng lên má. Tránh cánh mũi\, rãnh mũi\, lông
+  mày.\nLưu ý: ✕ KHÔNG dùng Azelaic tối nay · Đất sét: rửa 
+ trước khi khô nứt · Viêm da tiết bã: KHÔNG thoa kem dưỡng N
+ MF vào cánh mũi\, rãnh mũi\, lông mày
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 7 – Mặt nạ đất sét
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p1-6-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261220T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:☀️ Chủ nhật – Skincare sáng
+DESCRIPTION:Chủ nhật – Sáng · Tuần 1–2 · Làm quen\n1) CeraVe 
+ Foaming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “F
+ oaming Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, ma
+ ssage 30 giây\, rửa nước mát.\n2) Bringreen Tea Tree Cica Soothing 
+ Toner (Chai nước xanh ngọc\, nắp vặn xanh · chữ đỏ “TEA T
+ REE CICA”): 3–4 giọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 l
+ ớp khắp mặt.\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ 
+ giọt 60ml · hộp ghi “Blemish Formula”): 2–3 giọt. Chấm 5 đ
+ iểm rồi tán đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The 
+ Ordinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “H
+ ydration Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, v
+ ỗ nhẹ cho thấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizin
+ g Sun Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “자작나
+ 무 수분 선크림”): 2 đốt ngón tay. Chấm đều mặt và cổ
+ \, tán nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi biển\, r
+ a mồ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuý
+ p nhãn cam\, băng xanh).\nLưu ý: Tuần làm quen: Niacinamide sáng n
+ ay · ☀ Ra nắng sau 15 phút · dặm lại sau 2–3 giờ nếu ở 
+ ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Chủ nhật – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p1-6-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261220T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:🌙 Chủ nhật – Đêm phục hồi · chưa dùng Azelaic
+DESCRIPTION:Chủ nhật – Tối · Tuần 1–2 · Làm quen\n1) Garnier
+  Micellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, n
+ ắp xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 
+ 5 giây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleans
+ er (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanse
+ r”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rử
+ a nước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nước x
+ anh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3–4 g
+ iọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt.\n4) 
+ Bringreen Zinc Teca 1.2% Blemish Serum (Chai thủy tinh xanh lá đậm\,
+  nắp nhỏ giọt trắng): 2–3 giọt. Vỗ nhẹ khắp mặt\, thê
+ m 1 giọt ở cánh mũi\, lông mày.\n5) The Ordinary Hyaluronic Acid 2
+ % + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support Formula
+ ”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho thấm.\n6
+ ) The Ordinary Natural Moisturizing Factors + HA (Tuýp · hộp ghi “Su
+ rface Hydration Formula” (KHÔNG có chữ Rich)): Nửa hạt đậu. L
+ ớp mỏng lên má. Tránh cánh mũi\, rãnh mũi\, lông mày.\nLưu 
+ ý: ☾ Đêm phục hồi · không hoạt chất mạnh · Viêm da ti
+ ết bã: KHÔNG thoa kem dưỡng NMF vào cánh mũi\, rãnh mũi\, lôn
+ g mày · Mụn sưng: dán Micro Dot Patch (hộp đỏ trắng) qua đê
+ m
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Chủ nhật – Đêm phục hồi · chưa dùng Azelaic
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p2-0-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261228T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:☀️ Thứ 2 – Skincare sáng
+DESCRIPTION:Thứ 2 – Sáng · Tuần 3–4 · Tăng dần\n1) CeraVe Foa
+ ming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Foam
+ ing Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, massa
+ ge 30 giây\, rửa nước mát.\n2) Bringreen Tea Tree Cica Soothing Ton
+ er (Chai nước xanh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE
+  CICA”): 3–4 giọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp 
+ khắp mặt.\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ giọ
+ t 60ml · hộp ghi “Blemish Formula”): 2–3 giọt. Chấm 5 điểm
+  rồi tán đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The Ordin
+ ary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydrat
+ ion Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ n
+ hẹ cho thấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizing Sun
+  Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “자작나무 
+ 수분 선크림”): 2 đốt ngón tay. Chấm đều mặt và cổ\, t
+ án nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi biển\, ra m
+ ồ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuýp n
+ hãn cam\, băng xanh).\nLưu ý: ☀ Ra nắng sau 15 phút · dặm lạ
+ i sau 2–3 giờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 2 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p2-0-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261228T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:🌙 Thứ 2 – Đêm hoạt chất · Azelaic
+DESCRIPTION:Thứ 2 – Tối · Tuần 3–4 · Tăng dần\n1) Garnier Mi
+ cellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, nắ
+ p xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 5 g
+ iây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleanser 
+ (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanser
+ ”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rửa
+  nước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nước xa
+ nh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3–4 gi
+ ọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt.\n4) T
+ he Ordinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi 
+ “Hydration Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm
+ \, vỗ nhẹ cho thấm. Chờ 0.8 phút.\n5) The Ordinary Azelaic Acid S
+ uspension 10% (Tuýp nhỏ 30ml · hộp ghi “DIRECT ACIDS”): 1 hạt 
+ đậu. Chấm đều 5 điểm\, tán mỏng\, tránh mắt và môi. Ch
+ ờ 1.5 phút.\n6) The Ordinary Natural Moisturizing Factors + HA (Tuýp 
+ · hộp ghi “Surface Hydration Formula” (KHÔNG có chữ Rich)): N
+ ửa hạt đậu. Lớp mỏng lên má. Tránh cánh mũi\, rãnh mũi\,
+  lông mày.\nLưu ý: ⚠ Azelaic thoa SAU HA vì nền silicone · Mỗi
+  tối chỉ 1 hoạt chất mạnh · Viêm da tiết bã: KHÔNG thoa ke
+ m dưỡng NMF vào cánh mũi\, rãnh mũi\, lông mày
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 2 – Đêm hoạt chất · Azelaic
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p2-1-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261229T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:☀️ Thứ 3 – Skincare sáng
+DESCRIPTION:Thứ 3 – Sáng · Tuần 3–4 · Tăng dần\n1) CeraVe Foa
+ ming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Foam
+ ing Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, massa
+ ge 30 giây\, rửa nước mát.\n2) Mediheal Madecassoside Blemish Pad (
+ Hộp vuông nhựa xanh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH P
+ AD”): 1 miếng pad. Lau nhẹ từ trong ra ngoài\, không chà xát.\
+ n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ giọt 60ml · hộ
+ p ghi “Blemish Formula”): 2–3 giọt. Chấm 5 điểm rồi tán đ
+ ều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The Ordinary Hyaluronic
+  Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support Fo
+ rmula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho thấ
+ m. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizing Sun Cream (Tuýp 
+ trắng\, nhãn xanh dương\, chữ Hàn “자작나무 수분 선크림
+ ”): 2 đốt ngón tay. Chấm đều mặt và cổ\, tán nhẹ\, khô
+ ng chà. Chờ 15 phút. Nắng gắt\, đi biển\, ra mồ hôi: thay b
+ ằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuýp nhãn cam\, băng
+  xanh).\nLưu ý: ☀ Ra nắng sau 15 phút · dặm lại sau 2–3 gi
+ ờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 3 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p2-1-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261229T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:🌙 Thứ 3 – Đêm phục hồi
+DESCRIPTION:Thứ 3 – Tối · Tuần 3–4 · Tăng dần\n1) Garnier Mi
+ cellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, nắ
+ p xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 5 g
+ iây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleanser 
+ (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanser
+ ”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rửa
+  nước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nước xa
+ nh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3–4 gi
+ ọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt.\n4) B
+ ringreen Zinc Teca 1.2% Blemish Serum (Chai thủy tinh xanh lá đậm\, 
+ nắp nhỏ giọt trắng): 2–3 giọt. Vỗ nhẹ khắp mặt\, thêm
+  1 giọt ở cánh mũi\, lông mày.\n5) The Ordinary Hyaluronic Acid 2%
+  + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support Formula”
+ ): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho thấm.\n6) T
+ he Ordinary Natural Moisturizing Factors + HA (Tuýp · hộp ghi “Surfa
+ ce Hydration Formula” (KHÔNG có chữ Rich)): Nửa hạt đậu. Lớ
+ p mỏng lên má. Tránh cánh mũi\, rãnh mũi\, lông mày.\nLưu ý: 
+ ☾ Đêm phục hồi · không hoạt chất mạnh · Viêm da tiết b
+ ã: KHÔNG thoa kem dưỡng NMF vào cánh mũi\, rãnh mũi\, lông mày
+  · Mụn sưng: dán Micro Dot Patch (hộp đỏ trắng) qua đêm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 3 – Đêm phục hồi
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p2-2-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261230T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:☀️ Thứ 4 – Skincare sáng
+DESCRIPTION:Thứ 4 – Sáng · Tuần 3–4 · Tăng dần\n1) CeraVe Foa
+ ming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Foam
+ ing Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, massa
+ ge 30 giây\, rửa nước mát.\n2) Bringreen Tea Tree Cica Soothing Ton
+ er (Chai nước xanh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE
+  CICA”): 3–4 giọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp 
+ khắp mặt.\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ giọ
+ t 60ml · hộp ghi “Blemish Formula”): 2–3 giọt. Chấm 5 điểm
+  rồi tán đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The Ordin
+ ary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydrat
+ ion Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ n
+ hẹ cho thấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizing Sun
+  Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “자작나무 
+ 수분 선크림”): 2 đốt ngón tay. Chấm đều mặt và cổ\, t
+ án nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi biển\, ra m
+ ồ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuýp n
+ hãn cam\, băng xanh).\nLưu ý: ☀ Ra nắng sau 15 phút · dặm lạ
+ i sau 2–3 giờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 4 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p2-2-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261230T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:🌙 Thứ 4 – Ủ bã nhờn ilso
+DESCRIPTION:Thứ 4 – Tối · Tuần 3–4 · Tăng dần\n1) Garnier Mi
+ cellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, nắ
+ p xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 5 g
+ iây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleanser 
+ (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanser
+ ”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rửa
+  nước mát.\n3) ilso Super Melting Sebum Softener (bộ kit) (Chai tron
+ g đầu nhọn chữ “ilso” + bông ủ\, màng ủ mũi\, que gạt)
+ : Thấm đẫm bông ủ. Đắp bông lên mũi\, cánh mũi\, cằm\; p
+ hủ màng ủ mũi trong kit. Ủ 10–15 phút.\n4) Gỡ màng ủ · đ
+ ẩy nhẹ bã nhờn (KHÔNG nặn\, không cạy bằng móng tay): Nh
+ ẹ tay. Gỡ màng ủ\; dùng que gạt trong kit hoặc tăm bông đ
+ ẩy nhẹ.\n5) Rửa lại bằng nước ấm (Không cần sữa rửa 
+ mặt lần 2): Nước ấm. Vốc nước ấm rửa sạch dung dịch 
+ còn lại.\n6) Mediheal Madecassoside Blemish Pad (Hộp vuông nhựa xa
+ nh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH PAD”): 1 miếng pad.
+  Đắp pad lên vùng vừa làm sạch\, như mặt nạ giấy. Chờ 3
+  phút.\n7) Bringreen Zinc Teca 1.2% Blemish Serum (Chai thủy tinh xanh 
+ lá đậm\, nắp nhỏ giọt trắng): 2–3 giọt. Vỗ nhẹ khắp 
+ mặt\, thêm 1 giọt ở cánh mũi\, lông mày.\n8) The Ordinary Natur
+ al Moisturizing Factors + HA (Tuýp · hộp ghi “Surface Hydration Form
+ ula” (KHÔNG có chữ Rich)): Nửa hạt đậu. Lớp mỏng lên má
+ . Tránh cánh mũi\, rãnh mũi\, lông mày.\nLưu ý: ✕ KHÔNG dùng 
+ Azelaic tối nay · Không nặn\, không cạy\, không dùng miếng l
+ ột mũi · Viêm da tiết bã: KHÔNG thoa kem dưỡng NMF vào cánh 
+ mũi\, rãnh mũi\, lông mày
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 4 – Ủ bã nhờn ilso
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p2-3-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261231T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:☀️ Thứ 5 – Skincare sáng
+DESCRIPTION:Thứ 5 – Sáng · Tuần 3–4 · Tăng dần\n1) CeraVe Foa
+ ming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Foam
+ ing Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, massa
+ ge 30 giây\, rửa nước mát.\n2) Mediheal Madecassoside Blemish Pad (
+ Hộp vuông nhựa xanh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH P
+ AD”): 1 miếng pad. Lau nhẹ từ trong ra ngoài\, không chà xát.\
+ n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ giọt 60ml · hộ
+ p ghi “Blemish Formula”): 2–3 giọt. Chấm 5 điểm rồi tán đ
+ ều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The Ordinary Hyaluronic
+  Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support Fo
+ rmula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho thấ
+ m. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizing Sun Cream (Tuýp 
+ trắng\, nhãn xanh dương\, chữ Hàn “자작나무 수분 선크림
+ ”): 2 đốt ngón tay. Chấm đều mặt và cổ\, tán nhẹ\, khô
+ ng chà. Chờ 15 phút. Nắng gắt\, đi biển\, ra mồ hôi: thay b
+ ằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuýp nhãn cam\, băng
+  xanh).\nLưu ý: ☀ Ra nắng sau 15 phút · dặm lại sau 2–3 gi
+ ờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 5 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p2-3-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261231T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:🌙 Thứ 5 – Đêm hoạt chất · Azelaic
+DESCRIPTION:Thứ 5 – Tối · Tuần 3–4 · Tăng dần\n1) Garnier Mi
+ cellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, nắ
+ p xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 5 g
+ iây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleanser 
+ (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanser
+ ”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rửa
+  nước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nước xa
+ nh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3–4 gi
+ ọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt.\n4) T
+ he Ordinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi 
+ “Hydration Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm
+ \, vỗ nhẹ cho thấm. Chờ 0.8 phút.\n5) The Ordinary Azelaic Acid S
+ uspension 10% (Tuýp nhỏ 30ml · hộp ghi “DIRECT ACIDS”): 1 hạt 
+ đậu. Chấm đều 5 điểm\, tán mỏng\, tránh mắt và môi. Ch
+ ờ 1.5 phút.\n6) The Ordinary Natural Moisturizing Factors + HA (Tuýp 
+ · hộp ghi “Surface Hydration Formula” (KHÔNG có chữ Rich)): N
+ ửa hạt đậu. Lớp mỏng lên má. Tránh cánh mũi\, rãnh mũi\,
+  lông mày.\nLưu ý: ⚠ Azelaic thoa SAU HA vì nền silicone · Mỗi
+  tối chỉ 1 hoạt chất mạnh · Viêm da tiết bã: KHÔNG thoa ke
+ m dưỡng NMF vào cánh mũi\, rãnh mũi\, lông mày
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 5 – Đêm hoạt chất · Azelaic
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p2-4-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270101T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:☀️ Thứ 6 – Skincare sáng
+DESCRIPTION:Thứ 6 – Sáng · Tuần 3–4 · Tăng dần\n1) CeraVe Foa
+ ming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Foam
+ ing Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, massa
+ ge 30 giây\, rửa nước mát.\n2) Bringreen Tea Tree Cica Soothing Ton
+ er (Chai nước xanh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE
+  CICA”): 3–4 giọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp 
+ khắp mặt.\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ giọ
+ t 60ml · hộp ghi “Blemish Formula”): 2–3 giọt. Chấm 5 điểm
+  rồi tán đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The Ordin
+ ary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydrat
+ ion Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ n
+ hẹ cho thấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizing Sun
+  Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “자작나무 
+ 수분 선크림”): 2 đốt ngón tay. Chấm đều mặt và cổ\, t
+ án nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi biển\, ra m
+ ồ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuýp n
+ hãn cam\, băng xanh).\nLưu ý: ☀ Ra nắng sau 15 phút · dặm lạ
+ i sau 2–3 giờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 6 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p2-4-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270101T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:🌙 Thứ 6 – Đêm phục hồi
+DESCRIPTION:Thứ 6 – Tối · Tuần 3–4 · Tăng dần\n1) Garnier Mi
+ cellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, nắ
+ p xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 5 g
+ iây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleanser 
+ (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanser
+ ”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rửa
+  nước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nước xa
+ nh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3–4 gi
+ ọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt.\n4) B
+ ringreen Zinc Teca 1.2% Blemish Serum (Chai thủy tinh xanh lá đậm\, 
+ nắp nhỏ giọt trắng): 2–3 giọt. Vỗ nhẹ khắp mặt\, thêm
+  1 giọt ở cánh mũi\, lông mày.\n5) The Ordinary Hyaluronic Acid 2%
+  + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support Formula”
+ ): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho thấm.\n6) T
+ he Ordinary Natural Moisturizing Factors + HA (Tuýp · hộp ghi “Surfa
+ ce Hydration Formula” (KHÔNG có chữ Rich)): Nửa hạt đậu. Lớ
+ p mỏng lên má. Tránh cánh mũi\, rãnh mũi\, lông mày.\nLưu ý: 
+ ☾ Đêm phục hồi · không hoạt chất mạnh · Viêm da tiết b
+ ã: KHÔNG thoa kem dưỡng NMF vào cánh mũi\, rãnh mũi\, lông mày
+  · Mụn sưng: dán Micro Dot Patch (hộp đỏ trắng) qua đêm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 6 – Đêm phục hồi
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p2-5-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270102T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:☀️ Thứ 7 – Skincare sáng
+DESCRIPTION:Thứ 7 – Sáng · Tuần 3–4 · Tăng dần\n1) CeraVe Foa
+ ming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Foam
+ ing Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, massa
+ ge 30 giây\, rửa nước mát.\n2) Mediheal Madecassoside Blemish Pad (
+ Hộp vuông nhựa xanh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH P
+ AD”): 1 miếng pad. Lau nhẹ từ trong ra ngoài\, không chà xát.\
+ n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ giọt 60ml · hộ
+ p ghi “Blemish Formula”): 2–3 giọt. Chấm 5 điểm rồi tán đ
+ ều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The Ordinary Hyaluronic
+  Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support Fo
+ rmula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho thấ
+ m. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizing Sun Cream (Tuýp 
+ trắng\, nhãn xanh dương\, chữ Hàn “자작나무 수분 선크림
+ ”): 2 đốt ngón tay. Chấm đều mặt và cổ\, tán nhẹ\, khô
+ ng chà. Chờ 15 phút. Nắng gắt\, đi biển\, ra mồ hôi: thay b
+ ằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuýp nhãn cam\, băng
+  xanh).\nLưu ý: ☀ Ra nắng sau 15 phút · dặm lại sau 2–3 gi
+ ờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 7 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p2-5-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270102T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:🌙 Thứ 7 – Mặt nạ đất sét
+DESCRIPTION:Thứ 7 – Tối · Tuần 3–4 · Tăng dần\n1) Garnier Mi
+ cellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, nắ
+ p xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 5 g
+ iây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleanser 
+ (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanser
+ ”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rửa
+  nước mát.\n3) innisfree Super Volcanic Pore Clay Mask 2X (Hũ thủy 
+ tinh đen\, nắp đen\, chữ trắng “Super Volcanic”): Lớp mỏng
+ \, 1 thìa gạt. Thoa chữ T và má trong\; rửa trước khi khô n
+ ứt. Chờ 7 phút.\n4) Mediheal Madecassoside Blemish Pad (Hộp vuông 
+ nhựa xanh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH PAD”): 1 mi
+ ếng pad. Đắp pad lên vùng vừa làm sạch\, như mặt nạ giấ
+ y. Chờ 3 phút.\n5) The Ordinary Hyaluronic Acid 2% + B5 (Chai nhỏ gi
+ ọt 60ml · hộp ghi “Hydration Support Formula”): 2–3 giọt. Tho
+ a khi da còn hơi ẩm\, vỗ nhẹ cho thấm.\n6) Bringreen Zinc Teca 1
+ .2% Blemish Serum (Chai thủy tinh xanh lá đậm\, nắp nhỏ giọt t
+ rắng): 2–3 giọt. Vỗ nhẹ khắp mặt\, thêm 1 giọt ở cánh 
+ mũi\, lông mày.\n7) The Ordinary Natural Moisturizing Factors + HA (Tu
+ ýp · hộp ghi “Surface Hydration Formula” (KHÔNG có chữ Rich)):
+  Nửa hạt đậu. Lớp mỏng lên má. Tránh cánh mũi\, rãnh mũi
+ \, lông mày.\nLưu ý: ✕ KHÔNG dùng Azelaic tối nay · Đất sét
+ : rửa trước khi khô nứt · Viêm da tiết bã: KHÔNG thoa kem d
+ ưỡng NMF vào cánh mũi\, rãnh mũi\, lông mày
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 7 – Mặt nạ đất sét
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p2-6-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270103T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:☀️ Chủ nhật – Skincare sáng
+DESCRIPTION:Chủ nhật – Sáng · Tuần 3–4 · Tăng dần\n1) CeraV
+ e Foaming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc 
+ “Foaming Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\
+ , massage 30 giây\, rửa nước mát.\n2) Bringreen Tea Tree Cica Sooth
+ ing Toner (Chai nước xanh ngọc\, nắp vặn xanh · chữ đỏ “T
+ EA TREE CICA”): 3–4 giọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2
+  lớp khắp mặt.\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nh
+ ỏ giọt 60ml · hộp ghi “Blemish Formula”): 2–3 giọt. Chấm 
+ 5 điểm rồi tán đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) 
+ The Ordinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi 
+ “Hydration Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm
+ \, vỗ nhẹ cho thấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moistur
+ izing Sun Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “자작
+ 나무 수분 선크림”): 2 đốt ngón tay. Chấm đều mặt và c
+ ổ\, tán nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi biển\
+ , ra mồ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (t
+ uýp nhãn cam\, băng xanh).\nLưu ý: ☀ Ra nắng sau 15 phút · dặ
+ m lại sau 2–3 giờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Chủ nhật – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p2-6-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270103T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY;COUNT=2
+SUMMARY:🌙 Chủ nhật – Đêm phục hồi · chưa tới tối Azela
+ ic
+DESCRIPTION:Chủ nhật – Tối · Tuần 3–4 · Tăng dần\n1) Garni
+ er Micellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\,
+  nắp xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bôn
+ g 5 giây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Clea
+ nser (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Clean
+ ser”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, r
+ ửa nước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nướ
+ c xanh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3–
+ 4 giọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt.\n
+ 4) Bringreen Zinc Teca 1.2% Blemish Serum (Chai thủy tinh xanh lá đậ
+ m\, nắp nhỏ giọt trắng): 2–3 giọt. Vỗ nhẹ khắp mặt\, t
+ hêm 1 giọt ở cánh mũi\, lông mày.\n5) The Ordinary Hyaluronic Aci
+ d 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support Formul
+ a”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho thấm.\n
+ 6) The Ordinary Natural Moisturizing Factors + HA (Tuýp · hộp ghi “S
+ urface Hydration Formula” (KHÔNG có chữ Rich)): Nửa hạt đậu. 
+ Lớp mỏng lên má. Tránh cánh mũi\, rãnh mũi\, lông mày.\nLưu 
+ ý: ☾ Đêm phục hồi · không hoạt chất mạnh · Viêm da ti
+ ết bã: KHÔNG thoa kem dưỡng NMF vào cánh mũi\, rãnh mũi\, lôn
+ g mày · Mụn sưng: dán Micro Dot Patch (hộp đỏ trắng) qua đê
+ m
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Chủ nhật – Đêm phục hồi · chưa tới tối A
+ zelaic
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p3-0-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270111T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY
+SUMMARY:☀️ Thứ 2 – Skincare sáng
+DESCRIPTION:Thứ 2 – Sáng · Từ tuần 5 · Ổn định\n1) CeraVe F
+ oaming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Fo
+ aming Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, mas
+ sage 30 giây\, rửa nước mát.\n2) Bringreen Tea Tree Cica Soothing T
+ oner (Chai nước xanh ngọc\, nắp vặn xanh · chữ đỏ “TEA TR
+ EE CICA”): 3–4 giọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớ
+ p khắp mặt.\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ gi
+ ọt 60ml · hộp ghi “Blemish Formula”): 2–3 giọt. Chấm 5 đi
+ ểm rồi tán đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The O
+ rdinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hy
+ dration Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, v
+ ỗ nhẹ cho thấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizin
+ g Sun Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “자작나
+ 무 수분 선크림”): 2 đốt ngón tay. Chấm đều mặt và cổ
+ \, tán nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi biển\, r
+ a mồ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuý
+ p nhãn cam\, băng xanh).\nLưu ý: ☀ Ra nắng sau 15 phút · dặm l
+ ại sau 2–3 giờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 2 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p3-0-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270111T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY
+SUMMARY:🌙 Thứ 2 – Đêm hoạt chất · Azelaic
+DESCRIPTION:Thứ 2 – Tối · Từ tuần 5 · Ổn định\n1) Garnier 
+ Micellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, n
+ ắp xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 
+ 5 giây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleans
+ er (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanse
+ r”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rử
+ a nước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nước x
+ anh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3–4 g
+ iọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt.\n4) 
+ The Ordinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi 
+ “Hydration Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm
+ \, vỗ nhẹ cho thấm. Chờ 0.8 phút.\n5) The Ordinary Azelaic Acid S
+ uspension 10% (Tuýp nhỏ 30ml · hộp ghi “DIRECT ACIDS”): 1 hạt 
+ đậu. Chấm đều 5 điểm\, tán mỏng\, tránh mắt và môi. Ch
+ ờ 1.5 phút.\n6) The Ordinary Natural Moisturizing Factors + HA (Tuýp 
+ · hộp ghi “Surface Hydration Formula” (KHÔNG có chữ Rich)): N
+ ửa hạt đậu. Lớp mỏng lên má. Tránh cánh mũi\, rãnh mũi\,
+  lông mày.\nLưu ý: ⚠ Azelaic thoa SAU HA vì nền silicone · Mỗi
+  tối chỉ 1 hoạt chất mạnh · Viêm da tiết bã: KHÔNG thoa ke
+ m dưỡng NMF vào cánh mũi\, rãnh mũi\, lông mày
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 2 – Đêm hoạt chất · Azelaic
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p3-1-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270112T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY
+SUMMARY:☀️ Thứ 3 – Skincare sáng
+DESCRIPTION:Thứ 3 – Sáng · Từ tuần 5 · Ổn định\n1) CeraVe F
+ oaming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Fo
+ aming Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, mas
+ sage 30 giây\, rửa nước mát.\n2) Mediheal Madecassoside Blemish Pad
+  (Hộp vuông nhựa xanh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH
+  PAD”): 1 miếng pad. Lau nhẹ từ trong ra ngoài\, không chà xát
+ .\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ giọt 60ml · h
+ ộp ghi “Blemish Formula”): 2–3 giọt. Chấm 5 điểm rồi tán
+  đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The Ordinary Hyaluro
+ nic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support
+  Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho th
+ ấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizing Sun Cream (Tu
+ ýp trắng\, nhãn xanh dương\, chữ Hàn “자작나무 수분 선
+ 크림”): 2 đốt ngón tay. Chấm đều mặt và cổ\, tán nhẹ\
+ , không chà. Chờ 15 phút. Nắng gắt\, đi biển\, ra mồ hôi: t
+ hay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuýp nhãn cam\, 
+ băng xanh).\nLưu ý: ☀ Ra nắng sau 15 phút · dặm lại sau 2–3
+  giờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 3 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p3-1-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270112T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY
+SUMMARY:🌙 Thứ 3 – Đêm phục hồi
+DESCRIPTION:Thứ 3 – Tối · Từ tuần 5 · Ổn định\n1) Garnier 
+ Micellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, n
+ ắp xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 
+ 5 giây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleans
+ er (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanse
+ r”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rử
+ a nước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nước x
+ anh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3–4 g
+ iọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt.\n4) 
+ Bringreen Zinc Teca 1.2% Blemish Serum (Chai thủy tinh xanh lá đậm\,
+  nắp nhỏ giọt trắng): 2–3 giọt. Vỗ nhẹ khắp mặt\, thê
+ m 1 giọt ở cánh mũi\, lông mày.\n5) The Ordinary Hyaluronic Acid 2
+ % + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support Formula
+ ”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho thấm.\n6
+ ) The Ordinary Natural Moisturizing Factors + HA (Tuýp · hộp ghi “Su
+ rface Hydration Formula” (KHÔNG có chữ Rich)): Nửa hạt đậu. L
+ ớp mỏng lên má. Tránh cánh mũi\, rãnh mũi\, lông mày.\nLưu 
+ ý: ☾ Đêm phục hồi · không hoạt chất mạnh · Viêm da ti
+ ết bã: KHÔNG thoa kem dưỡng NMF vào cánh mũi\, rãnh mũi\, lôn
+ g mày · Mụn sưng: dán Micro Dot Patch (hộp đỏ trắng) qua đê
+ m
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 3 – Đêm phục hồi
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p3-2-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270113T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY
+SUMMARY:☀️ Thứ 4 – Skincare sáng
+DESCRIPTION:Thứ 4 – Sáng · Từ tuần 5 · Ổn định\n1) CeraVe F
+ oaming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Fo
+ aming Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, mas
+ sage 30 giây\, rửa nước mát.\n2) Bringreen Tea Tree Cica Soothing T
+ oner (Chai nước xanh ngọc\, nắp vặn xanh · chữ đỏ “TEA TR
+ EE CICA”): 3–4 giọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớ
+ p khắp mặt.\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ gi
+ ọt 60ml · hộp ghi “Blemish Formula”): 2–3 giọt. Chấm 5 đi
+ ểm rồi tán đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The O
+ rdinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hy
+ dration Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, v
+ ỗ nhẹ cho thấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizin
+ g Sun Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “자작나
+ 무 수분 선크림”): 2 đốt ngón tay. Chấm đều mặt và cổ
+ \, tán nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi biển\, r
+ a mồ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuý
+ p nhãn cam\, băng xanh).\nLưu ý: ☀ Ra nắng sau 15 phút · dặm l
+ ại sau 2–3 giờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 4 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p3-2-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270113T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY
+SUMMARY:🌙 Thứ 4 – Ủ bã nhờn ilso
+DESCRIPTION:Thứ 4 – Tối · Từ tuần 5 · Ổn định\n1) Garnier 
+ Micellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, n
+ ắp xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 
+ 5 giây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleans
+ er (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanse
+ r”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rử
+ a nước mát.\n3) ilso Super Melting Sebum Softener (bộ kit) (Chai tro
+ ng đầu nhọn chữ “ilso” + bông ủ\, màng ủ mũi\, que gạt
+ ): Thấm đẫm bông ủ. Đắp bông lên mũi\, cánh mũi\, cằm\; 
+ phủ màng ủ mũi trong kit. Ủ 10–15 phút.\n4) Gỡ màng ủ · 
+ đẩy nhẹ bã nhờn (KHÔNG nặn\, không cạy bằng móng tay): Nh
+ ẹ tay. Gỡ màng ủ\; dùng que gạt trong kit hoặc tăm bông đ
+ ẩy nhẹ.\n5) Rửa lại bằng nước ấm (Không cần sữa rửa 
+ mặt lần 2): Nước ấm. Vốc nước ấm rửa sạch dung dịch 
+ còn lại.\n6) Mediheal Madecassoside Blemish Pad (Hộp vuông nhựa xa
+ nh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH PAD”): 1 miếng pad.
+  Đắp pad lên vùng vừa làm sạch\, như mặt nạ giấy. Chờ 3
+  phút.\n7) Bringreen Zinc Teca 1.2% Blemish Serum (Chai thủy tinh xanh 
+ lá đậm\, nắp nhỏ giọt trắng): 2–3 giọt. Vỗ nhẹ khắp 
+ mặt\, thêm 1 giọt ở cánh mũi\, lông mày.\n8) The Ordinary Natur
+ al Moisturizing Factors + HA (Tuýp · hộp ghi “Surface Hydration Form
+ ula” (KHÔNG có chữ Rich)): Nửa hạt đậu. Lớp mỏng lên má
+ . Tránh cánh mũi\, rãnh mũi\, lông mày.\nLưu ý: ✕ KHÔNG dùng 
+ Azelaic tối nay · Không nặn\, không cạy\, không dùng miếng l
+ ột mũi · Viêm da tiết bã: KHÔNG thoa kem dưỡng NMF vào cánh 
+ mũi\, rãnh mũi\, lông mày
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 4 – Ủ bã nhờn ilso
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p3-3-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270114T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY
+SUMMARY:☀️ Thứ 5 – Skincare sáng
+DESCRIPTION:Thứ 5 – Sáng · Từ tuần 5 · Ổn định\n1) CeraVe F
+ oaming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Fo
+ aming Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, mas
+ sage 30 giây\, rửa nước mát.\n2) Mediheal Madecassoside Blemish Pad
+  (Hộp vuông nhựa xanh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH
+  PAD”): 1 miếng pad. Lau nhẹ từ trong ra ngoài\, không chà xát
+ .\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ giọt 60ml · h
+ ộp ghi “Blemish Formula”): 2–3 giọt. Chấm 5 điểm rồi tán
+  đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The Ordinary Hyaluro
+ nic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support
+  Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho th
+ ấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizing Sun Cream (Tu
+ ýp trắng\, nhãn xanh dương\, chữ Hàn “자작나무 수분 선
+ 크림”): 2 đốt ngón tay. Chấm đều mặt và cổ\, tán nhẹ\
+ , không chà. Chờ 15 phút. Nắng gắt\, đi biển\, ra mồ hôi: t
+ hay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuýp nhãn cam\, 
+ băng xanh).\nLưu ý: ☀ Ra nắng sau 15 phút · dặm lại sau 2–3
+  giờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 5 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p3-3-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270114T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY
+SUMMARY:🌙 Thứ 5 – Đêm hoạt chất · Azelaic
+DESCRIPTION:Thứ 5 – Tối · Từ tuần 5 · Ổn định\n1) Garnier 
+ Micellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, n
+ ắp xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 
+ 5 giây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleans
+ er (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanse
+ r”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rử
+ a nước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nước x
+ anh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3–4 g
+ iọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt.\n4) 
+ The Ordinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi 
+ “Hydration Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm
+ \, vỗ nhẹ cho thấm. Chờ 0.8 phút.\n5) The Ordinary Azelaic Acid S
+ uspension 10% (Tuýp nhỏ 30ml · hộp ghi “DIRECT ACIDS”): 1 hạt 
+ đậu. Chấm đều 5 điểm\, tán mỏng\, tránh mắt và môi. Ch
+ ờ 1.5 phút.\n6) The Ordinary Natural Moisturizing Factors + HA (Tuýp 
+ · hộp ghi “Surface Hydration Formula” (KHÔNG có chữ Rich)): N
+ ửa hạt đậu. Lớp mỏng lên má. Tránh cánh mũi\, rãnh mũi\,
+  lông mày.\nLưu ý: ⚠ Azelaic thoa SAU HA vì nền silicone · Mỗi
+  tối chỉ 1 hoạt chất mạnh · Viêm da tiết bã: KHÔNG thoa ke
+ m dưỡng NMF vào cánh mũi\, rãnh mũi\, lông mày
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 5 – Đêm hoạt chất · Azelaic
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p3-4-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270115T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY
+SUMMARY:☀️ Thứ 6 – Skincare sáng
+DESCRIPTION:Thứ 6 – Sáng · Từ tuần 5 · Ổn định\n1) CeraVe F
+ oaming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Fo
+ aming Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, mas
+ sage 30 giây\, rửa nước mát.\n2) Bringreen Tea Tree Cica Soothing T
+ oner (Chai nước xanh ngọc\, nắp vặn xanh · chữ đỏ “TEA TR
+ EE CICA”): 3–4 giọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớ
+ p khắp mặt.\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ gi
+ ọt 60ml · hộp ghi “Blemish Formula”): 2–3 giọt. Chấm 5 đi
+ ểm rồi tán đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The O
+ rdinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hy
+ dration Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, v
+ ỗ nhẹ cho thấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizin
+ g Sun Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “자작나
+ 무 수분 선크림”): 2 đốt ngón tay. Chấm đều mặt và cổ
+ \, tán nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi biển\, r
+ a mồ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuý
+ p nhãn cam\, băng xanh).\nLưu ý: ☀ Ra nắng sau 15 phút · dặm l
+ ại sau 2–3 giờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 6 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p3-4-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270115T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY
+SUMMARY:🌙 Thứ 6 – Đêm phục hồi
+DESCRIPTION:Thứ 6 – Tối · Từ tuần 5 · Ổn định\n1) Garnier 
+ Micellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, n
+ ắp xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 
+ 5 giây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleans
+ er (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanse
+ r”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rử
+ a nước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nước x
+ anh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3–4 g
+ iọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt.\n4) 
+ Bringreen Zinc Teca 1.2% Blemish Serum (Chai thủy tinh xanh lá đậm\,
+  nắp nhỏ giọt trắng): 2–3 giọt. Vỗ nhẹ khắp mặt\, thê
+ m 1 giọt ở cánh mũi\, lông mày.\n5) The Ordinary Hyaluronic Acid 2
+ % + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support Formula
+ ”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho thấm.\n6
+ ) The Ordinary Natural Moisturizing Factors + HA (Tuýp · hộp ghi “Su
+ rface Hydration Formula” (KHÔNG có chữ Rich)): Nửa hạt đậu. L
+ ớp mỏng lên má. Tránh cánh mũi\, rãnh mũi\, lông mày.\nLưu 
+ ý: ☾ Đêm phục hồi · không hoạt chất mạnh · Viêm da ti
+ ết bã: KHÔNG thoa kem dưỡng NMF vào cánh mũi\, rãnh mũi\, lôn
+ g mày · Mụn sưng: dán Micro Dot Patch (hộp đỏ trắng) qua đê
+ m
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 6 – Đêm phục hồi
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p3-5-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270116T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY
+SUMMARY:☀️ Thứ 7 – Skincare sáng
+DESCRIPTION:Thứ 7 – Sáng · Từ tuần 5 · Ổn định\n1) CeraVe F
+ oaming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Fo
+ aming Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\, mas
+ sage 30 giây\, rửa nước mát.\n2) Mediheal Madecassoside Blemish Pad
+  (Hộp vuông nhựa xanh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH
+  PAD”): 1 miếng pad. Lau nhẹ từ trong ra ngoài\, không chà xát
+ .\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nhỏ giọt 60ml · h
+ ộp ghi “Blemish Formula”): 2–3 giọt. Chấm 5 điểm rồi tán
+  đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) The Ordinary Hyaluro
+ nic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi “Hydration Support
+  Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm\, vỗ nhẹ cho th
+ ấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moisturizing Sun Cream (Tu
+ ýp trắng\, nhãn xanh dương\, chữ Hàn “자작나무 수분 선
+ 크림”): 2 đốt ngón tay. Chấm đều mặt và cổ\, tán nhẹ\
+ , không chà. Chờ 15 phút. Nắng gắt\, đi biển\, ra mồ hôi: t
+ hay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (tuýp nhãn cam\, 
+ băng xanh).\nLưu ý: ☀ Ra nắng sau 15 phút · dặm lại sau 2–3
+  giờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Thứ 7 – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p3-5-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270116T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY
+SUMMARY:🌙 Thứ 7 – Mặt nạ đất sét
+DESCRIPTION:Thứ 7 – Tối · Từ tuần 5 · Ổn định\n1) Garnier 
+ Micellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt\, n
+ ắp xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp bông 
+ 5 giây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial Cleans
+ er (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cleanse
+ r”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\, rử
+ a nước mát.\n3) innisfree Super Volcanic Pore Clay Mask 2X (Hũ thủy
+  tinh đen\, nắp đen\, chữ trắng “Super Volcanic”): Lớp mỏn
+ g\, 1 thìa gạt. Thoa chữ T và má trong\; rửa trước khi khô n
+ ứt. Chờ 7 phút.\n4) Mediheal Madecassoside Blemish Pad (Hộp vuông 
+ nhựa xanh ngọc\, chữ trắng “MADECASSOSIDE BLEMISH PAD”): 1 mi
+ ếng pad. Đắp pad lên vùng vừa làm sạch\, như mặt nạ giấ
+ y. Chờ 3 phút.\n5) The Ordinary Hyaluronic Acid 2% + B5 (Chai nhỏ gi
+ ọt 60ml · hộp ghi “Hydration Support Formula”): 2–3 giọt. Tho
+ a khi da còn hơi ẩm\, vỗ nhẹ cho thấm.\n6) Bringreen Zinc Teca 1
+ .2% Blemish Serum (Chai thủy tinh xanh lá đậm\, nắp nhỏ giọt t
+ rắng): 2–3 giọt. Vỗ nhẹ khắp mặt\, thêm 1 giọt ở cánh 
+ mũi\, lông mày.\n7) The Ordinary Natural Moisturizing Factors + HA (Tu
+ ýp · hộp ghi “Surface Hydration Formula” (KHÔNG có chữ Rich)):
+  Nửa hạt đậu. Lớp mỏng lên má. Tránh cánh mũi\, rãnh mũi
+ \, lông mày.\nLưu ý: ✕ KHÔNG dùng Azelaic tối nay · Đất sét
+ : rửa trước khi khô nứt · Viêm da tiết bã: KHÔNG thoa kem d
+ ưỡng NMF vào cánh mũi\, rãnh mũi\, lông mày
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Thứ 7 – Mặt nạ đất sét
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p3-6-am@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270117T073000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY
+SUMMARY:☀️ Chủ nhật – Skincare sáng
+DESCRIPTION:Chủ nhật – Sáng · Từ tuần 5 · Ổn định\n1) Cer
+ aVe Foaming Facial Cleanser (Chai vòi nhấn trắng\, chữ xanh ngọc 
+ “Foaming Facial Cleanser”): 1 lần nhấn. Tạo bọt với nước\
+ , massage 30 giây\, rửa nước mát.\n2) Bringreen Tea Tree Cica Sooth
+ ing Toner (Chai nước xanh ngọc\, nắp vặn xanh · chữ đỏ “T
+ EA TREE CICA”): 3–4 giọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2
+  lớp khắp mặt.\n3) The Ordinary Niacinamide 10% + Zinc 1% (Chai nh
+ ỏ giọt 60ml · hộp ghi “Blemish Formula”): 2–3 giọt. Chấm 
+ 5 điểm rồi tán đều\, ưu tiên vùng chữ T. Chờ 1 phút.\n4) 
+ The Ordinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộp ghi 
+ “Hydration Support Formula”): 2–3 giọt. Thoa khi da còn hơi ẩm
+ \, vỗ nhẹ cho thấm. Chờ 1 phút.\n5) Round Lab Birch Juice Moistur
+ izing Sun Cream (Tuýp trắng\, nhãn xanh dương\, chữ Hàn “자작
+ 나무 수분 선크림”): 2 đốt ngón tay. Chấm đều mặt và c
+ ổ\, tán nhẹ\, không chà. Chờ 15 phút. Nắng gắt\, đi biển\
+ , ra mồ hôi: thay bằng La Roche-Posay Anthelios Ultra Cream SPF50+ (t
+ uýp nhãn cam\, băng xanh).\nLưu ý: ☀ Ra nắng sau 15 phút · dặ
+ m lại sau 2–3 giờ nếu ở ngoài trời
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:☀️ Chủ nhật – Skincare sáng
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skincare-p3-6-pm@ngoc
+DTSTAMP:20261213T153000Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20270117T213000
+DURATION:PT15M
+RRULE:FREQ=WEEKLY
+SUMMARY:🌙 Chủ nhật – Đêm hoạt chất · Azelaic
+DESCRIPTION:Chủ nhật – Tối · Từ tuần 5 · Ổn định\n1) Gar
+ nier Micellar Cleansing Water Salicylic BHA (Chai nhựa trong xanh nhạt
+ \, nắp xanh · chữ “Salicylic BHA”): 1 bông thấm đẫm. Áp b
+ ông 5 giây\, lau nhẹ từ trong ra ngoài.\n2) CeraVe Foaming Facial C
+ leanser (Chai vòi nhấn trắng\, chữ xanh ngọc “Foaming Facial Cl
+ eanser”): 1 lần nhấn. Tạo bọt với nước\, massage 30 giây\,
+  rửa nước mát.\n3) Bringreen Tea Tree Cica Soothing Toner (Chai nư
+ ớc xanh ngọc\, nắp vặn xanh · chữ đỏ “TEA TREE CICA”): 3
+ –4 giọt. Đổ ra lòng bàn tay\, vỗ nhẹ 1–2 lớp khắp mặt
+ .\n4) The Ordinary Hyaluronic Acid 2% + B5 (Chai nhỏ giọt 60ml · hộ
+ p ghi “Hydration Support Formula”): 2–3 giọt. Thoa khi da còn hơ
+ i ẩm\, vỗ nhẹ cho thấm. Chờ 0.8 phút.\n5) The Ordinary Azelaic 
+ Acid Suspension 10% (Tuýp nhỏ 30ml · hộp ghi “DIRECT ACIDS”): 1 
+ hạt đậu. Chấm đều 5 điểm\, tán mỏng\, tránh mắt và mô
+ i. Chờ 1.5 phút.\n6) The Ordinary Natural Moisturizing Factors + HA (Tu
+ ýp · hộp ghi “Surface Hydration Formula” (KHÔNG có chữ Rich)):
+  Nửa hạt đậu. Lớp mỏng lên má. Tránh cánh mũi\, rãnh mũi
+ \, lông mày.\nLưu ý: ⚠ Azelaic thoa SAU HA vì nền silicone · M
+ ỗi tối chỉ 1 hoạt chất mạnh · Viêm da tiết bã: KHÔNG tho
+ a kem dưỡng NMF vào cánh mũi\, rãnh mũi\, lông mày
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌙 Chủ nhật – Đêm hoạt chất · Azelaic
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
